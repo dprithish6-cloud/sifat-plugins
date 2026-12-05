@@ -1,0 +1,20 @@
+{
+  "name": "sifat-plugins",
+  "owner": {
+    "name": "Sifat Khanam Pathan"
+  },
+  "metadata": {
+    "description": "Personal plugin marketplace",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "sifat-frontend-design",
+      "source": "./plugins/sifat-frontend-design",
+      "description": "Sifat's editable version of the frontend-design skill: guidance for distinctive, intentional visual design.",
+      "version": "1.1.0",
+      "category": "design",
+      "license": "Apache-2.0"
+    }
+  ]
+}
